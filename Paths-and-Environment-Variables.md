@@ -1,4 +1,4 @@
-* the full paths to the binaries are
+* For example, if the full paths to the binaries are
 `/opt/idl/idl/bin/idl` and `/opt/trackvis/trackvis`
 
 They can be run by typing the above full paths at the prompt.
