@@ -2,4 +2,6 @@
 
 [[Screen primer]]
 
+[[Paths and Environment Variables]]
+
 
